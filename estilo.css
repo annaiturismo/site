@@ -279,3 +279,21 @@ form .linha{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 img.foto{display:block;width:100%;height:220px;object-fit:cover}
 .precos-coluna .preco b{font-size:26px;white-space:nowrap}
 .precos-coluna .preco{padding:26px 14px}
+
+/* Galeria de fotos das páginas de destino */
+.galeria{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:200px;gap:12px}
+.gal-item{display:block;border-radius:14px;overflow:hidden;box-shadow:var(--sombra);background:var(--azul-claro)}
+.gal-item:first-child{grid-column:span 2;grid-row:span 2}
+.gal-item img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s}
+.gal-item:hover img{transform:scale(1.05)}
+@media(max-width:800px){.galeria{grid-template-columns:1fr 1fr;grid-auto-rows:150px}}
+.lightbox{position:fixed;inset:0;z-index:200;background:rgba(6,20,46,.94);display:none;align-items:center;justify-content:center}
+.lightbox.aberto{display:flex}
+.lightbox img{max-width:92vw;max-height:86vh;border-radius:10px;box-shadow:0 10px 40px rgba(0,0,0,.5)}
+.lightbox button{position:absolute;background:rgba(255,255,255,.14);color:#fff;border:0;cursor:pointer;font-size:38px;line-height:1;width:56px;height:56px;border-radius:50%}
+.lightbox button:hover{background:var(--ouro);color:var(--azul-esc)}
+.lb-fechar{top:18px;right:18px}
+.lb-ant{left:18px;top:50%;transform:translateY(-50%)}
+.lb-prox{right:18px;top:50%;transform:translateY(-50%)}
+.lb-cont{position:absolute;bottom:18px;left:50%;transform:translateX(-50%);color:#fff;font-weight:700;font-size:15px;opacity:.85}
+@media(max-width:600px){.lb-ant,.lb-prox{top:auto;bottom:10px;transform:none;width:48px;height:48px}}

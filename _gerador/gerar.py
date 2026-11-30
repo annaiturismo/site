@@ -19,6 +19,26 @@ def foto(d, i):
     p = d['passeios'][i]
     return 'img/%s.jpg' % (p[2] if len(p) > 2 and p[2] else '%s-%d' % (d['slug'], i + 1))
 
+def galeria(d):
+    # Fotos em img/galeria/<slug>/ (versão grande) e img/galeria/<slug>/mini/ (miniatura).
+    # Para preparar as fotos: python3 _gerador/fotos_galeria.py <slug> <fotos...>
+    pasta = os.path.join(RAIZ, 'img', 'galeria', d['slug'])
+    if not os.path.isdir(pasta):
+        return ''
+    fotos = sorted(f for f in os.listdir(pasta) if f.lower().endswith('.jpg'))
+    if not fotos:
+        return ''
+    nome = E(d['nome'])
+    itens = ''.join('''
+    <a class="gal-item" href="img/galeria/%s/%s"><img src="img/galeria/%s/mini/%s" alt="Foto de %s" loading="lazy"></a>''' % (d['slug'], f, d['slug'], f, nome) for f in fotos)
+    return '''
+<section class="galeria-sec"><div class="wrap">
+  <div class="titulo"><small>Fotos</small><h2>Conheça %s</h2><p>Toque nas fotos para ampliar.</p></div>
+  <div class="galeria">%s
+  </div>
+</div></section>
+''' % (nome, itens)
+
 def pagina(d):
     nome = E(d['nome'])
     h = []
@@ -61,6 +81,7 @@ def pagina(d):
 </div></section>
 ''' % (E(d['por_titulo']), '\n    '.join('<p>%s</p>' % E(p) for p in d['por']),
        '\n      '.join('<li><b>%s:</b> %s</li>' % (E(a), E(b)) for a, b in d['para'])))
+    h.append(galeria(d))
     ps = ''.join('''
     <div class="passeio"><img class="foto" src="%s" alt="" loading="lazy" onerror="this.remove()"><div class="txt"><h3>%s</h3><p>%s</p></div></div>''' % (foto(d, i), E(p[0]), E(p[1])) for i, p in enumerate(d['passeios']))
     h.append('''
@@ -151,6 +172,7 @@ def pagina(d):
   f.addEventListener('input',monta);f.addEventListener('change',monta);f.addEventListener('submit',function(e){e.preventDefault()});monta();
 })();
 </script>
+<script src="galeria.js" defer></script>
 </body></html>
 ''' % ('"%s"' % d['nome'].replace('"', '')))
     return ''.join(h)
