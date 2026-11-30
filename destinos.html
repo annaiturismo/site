@@ -61,6 +61,8 @@
 .dest .topo-d{height:132px;padding:16px 18px;display:flex;justify-content:space-between;align-items:flex-start;color:#fff;position:relative;
   background:var(--foto,none) center/cover,linear-gradient(140deg,var(--c1),var(--c2))}
 .dest .topo-d .emo{font-size:44px;line-height:1;position:absolute;right:18px;bottom:12px;opacity:.9}
+.dest .topo-d.com-foto{height:170px}
+.dest .topo-d.com-foto .regiao{background:rgba(10,38,84,.7);backdrop-filter:blur(2px)}
 .dest .regiao{background:rgba(0,0,0,.25);border-radius:999px;padding:4px 12px;font-size:12.5px;font-weight:800;letter-spacing:.04em}
 .dest .corpo{padding:22px 22px 24px;display:flex;flex-direction:column;flex:1}
 .dest h3{font-size:20px;margin-bottom:2px}
@@ -169,7 +171,7 @@
    GUIA DE DESTINOS · Annaí Turismo
    Para incluir, tirar ou editar um destino, mexa só na lista
    DESTINOS abaixo. Para colocar foto, preencha "foto" com o
-   caminho da imagem (ex.: "img/destinos/maceio.jpg").
+   caminho da imagem (ex.: "img/cards/maceio.jpg", 720x405).
    Para ligar à página própria do destino, preencha "pagina"
    (ex.: "destinos/maceio.html").
    ========================================================= */
@@ -200,83 +202,83 @@ var QUERIDINHOS = [
 /* inv: 1 = $, 2 = $$, 3 = $$$ */
 var DESTINOS = [
   /* ---------- PRAIAS DO NORDESTE ---------- */
-  {nome:'Maceió', pagina:'maceio.html', onde:'Alagoas', regiao:'Brasil', estilos:['nordeste','familia'], emo:'🏖️',
+  {nome:'Maceió', pagina:'maceio.html', foto:'img/cards/maceio.jpg', onde:'Alagoas', regiao:'Brasil', estilos:['nordeste','familia'], emo:'🏖️',
    desc:'Orla bonita e estruturada, piscinas naturais de Pajuçara e passeios para Gunga, Francês e São Miguel dos Milagres.',
    para:'Famílias e casais', epoca:'Setembro a março', dias:'6 a 7 noites', inv:2},
-  {nome:'Maragogi', pagina:'maragogi.html', onde:'Alagoas', regiao:'Brasil', estilos:['nordeste','romantico'], emo:'🐠',
+  {nome:'Maragogi', pagina:'maragogi.html', foto:'img/cards/maragogi.jpg', onde:'Alagoas', regiao:'Brasil', estilos:['nordeste','romantico'], emo:'🐠',
    desc:'As famosas galés, piscinas naturais em alto-mar, e a Rota Ecológica dos Milagres com praias quase desertas.',
    para:'Casais e quem quer sossego', epoca:'Setembro a março', dias:'5 a 7 noites', inv:2},
-  {nome:'Porto de Galinhas', pagina:'porto-de-galinhas.html', onde:'Pernambuco', regiao:'Brasil', estilos:['nordeste','familia','romantico'], emo:'🛶',
+  {nome:'Porto de Galinhas', pagina:'porto-de-galinhas.html', foto:'img/cards/porto-de-galinhas.jpg', onde:'Pernambuco', regiao:'Brasil', estilos:['nordeste','familia','romantico'], emo:'🛶',
    desc:'Passeio de jangada até as piscinas naturais, vila charmosa e praias como Muro Alto e Carneiros por perto.',
    para:'Famílias e casais', epoca:'Setembro a março', dias:'6 a 7 noites', inv:2},
-  {nome:'Recife e Olinda', pagina:'recife-olinda.html', onde:'Pernambuco', regiao:'Brasil', estilos:['nordeste','historia'], emo:'🎭',
+  {nome:'Recife e Olinda', pagina:'recife-olinda.html', foto:'img/cards/recife-olinda.jpg', onde:'Pernambuco', regiao:'Brasil', estilos:['nordeste','historia'], emo:'🎭',
    desc:'Praia de Boa Viagem, centro histórico do Recife Antigo e as ladeiras coloridas de Olinda, cheias de cultura.',
    para:'Quem gosta de cultura e praia', epoca:'Setembro a março', dias:'4 a 5 noites', inv:1},
-  {nome:'João Pessoa', pagina:'joao-pessoa.html', onde:'Paraíba', regiao:'Brasil', estilos:['nordeste','familia'], emo:'🌅',
+  {nome:'João Pessoa', pagina:'joao-pessoa.html', foto:'img/cards/joao-pessoa.jpg', onde:'Paraíba', regiao:'Brasil', estilos:['nordeste','familia'], emo:'🌅',
    desc:'Cidade tranquila e arborizada, piscinas de Picãozinho, Ponta do Seixas e o pôr do sol na Praia do Jacaré.',
    para:'Famílias e melhor idade', epoca:'Setembro a março', dias:'5 a 7 noites', inv:1},
-  {nome:'Natal', pagina:'natal.html', onde:'Rio Grande do Norte', regiao:'Brasil', estilos:['nordeste','familia','aventura'], emo:'🏜️',
+  {nome:'Natal', pagina:'natal.html', foto:'img/cards/natal.jpg', onde:'Rio Grande do Norte', regiao:'Brasil', estilos:['nordeste','familia','aventura'], emo:'🏜️',
    desc:'Passeio de buggy nas dunas de Genipabu, lagoas, Maracajaú e a Praia da Pipa a pouco mais de uma hora.',
    para:'Famílias e amigos', epoca:'Agosto a março', dias:'6 a 7 noites', inv:2},
-  {nome:'Aracaju', pagina:'aracaju.html', onde:'Sergipe', regiao:'Brasil', estilos:['nordeste','familia'], emo:'🦀',
+  {nome:'Aracaju', pagina:'aracaju.html', foto:'img/cards/aracaju.jpg', onde:'Sergipe', regiao:'Brasil', estilos:['nordeste','familia'], emo:'🦀',
    desc:'Orla de Atalaia com muita estrutura, comida farta e o passeio de catamarã pelo Cânion do Xingó.',
    para:'Famílias e melhor idade', epoca:'Setembro a março', dias:'5 a 7 noites', inv:1},
-  {nome:'Salvador', pagina:'salvador.html', onde:'Bahia', regiao:'Brasil', estilos:['nordeste','historia'], emo:'🥁',
+  {nome:'Salvador', pagina:'salvador.html', foto:'img/cards/salvador.jpg', onde:'Bahia', regiao:'Brasil', estilos:['nordeste','historia'], emo:'🥁',
    desc:'Pelourinho, Elevador Lacerda, igrejas históricas, acarajé e o pôr do sol no Farol da Barra.',
    para:'Quem gosta de história e culinária', epoca:'Setembro a março', dias:'4 a 5 noites', inv:2},
-  {nome:'Porto Seguro', pagina:'porto-seguro.html', onde:'Bahia', regiao:'Brasil', estilos:['nordeste','familia'], emo:'🎉',
+  {nome:'Porto Seguro', pagina:'porto-seguro.html', foto:'img/cards/porto-seguro.jpg', onde:'Bahia', regiao:'Brasil', estilos:['nordeste','familia'], emo:'🎉',
    desc:'Barracas de praia animadas, Arraial d\'Ajuda, parque aquático e passeios para Trancoso e Caraíva.',
    para:'Famílias, jovens e grupos', epoca:'Setembro a março e julho', dias:'6 a 7 noites', inv:1},
-  {nome:'Arraial d\'Ajuda', pagina:'arraial-dajuda.html', onde:'Bahia', regiao:'Brasil', estilos:['nordeste','romantico','familia'], emo:'🌺',
+  {nome:'Arraial d\'Ajuda', pagina:'arraial-dajuda.html', foto:'img/cards/arraial-dajuda.jpg', onde:'Bahia', regiao:'Brasil', estilos:['nordeste','romantico','familia'], emo:'🌺',
    desc:'Vila charmosa no alto da falésia, Rua do Mucugê, praias como Pitinga e Mucugê e Trancoso pertinho.',
    para:'Casais, famílias e amigos', epoca:'Setembro a março', dias:'5 a 7 noites', inv:2},
-  {nome:'Morro de São Paulo', pagina:'morro-de-sao-paulo.html', onde:'Bahia', regiao:'Brasil', estilos:['nordeste','aventura','romantico'], emo:'⛵',
+  {nome:'Morro de São Paulo', pagina:'morro-de-sao-paulo.html', foto:'img/cards/morro-de-sao-paulo.jpg', onde:'Bahia', regiao:'Brasil', estilos:['nordeste','aventura','romantico'], emo:'⛵',
    desc:'Ilha sem carros, praias numeradas, tirolesa, piscinas naturais e volta à ilha de lancha.',
    para:'Casais e amigos', epoca:'Setembro a março', dias:'4 a 5 noites', inv:2},
-  {nome:'Fortaleza', pagina:'fortaleza.html', onde:'Ceará', regiao:'Brasil', estilos:['nordeste','familia'], emo:'💦',
+  {nome:'Fortaleza', pagina:'fortaleza.html', foto:'img/cards/fortaleza.jpg', onde:'Ceará', regiao:'Brasil', estilos:['nordeste','familia'], emo:'💦',
    desc:'Beach Park, Praia do Futuro, Cumbuco e Canoa Quebrada. Ótima base para conhecer o litoral cearense.',
    para:'Famílias com crianças', epoca:'Julho a janeiro', dias:'6 a 7 noites', inv:2},
-  {nome:'Jericoacoara', pagina:'jericoacoara.html', onde:'Ceará', regiao:'Brasil', estilos:['nordeste','aventura','romantico'], emo:'🪁',
+  {nome:'Jericoacoara', pagina:'jericoacoara.html', foto:'img/cards/jericoacoara.jpg', onde:'Ceará', regiao:'Brasil', estilos:['nordeste','aventura','romantico'], emo:'🪁',
    desc:'Vila rústica, pôr do sol na Duna, Lagoa do Paraíso com redes na água e paraíso do kitesurfe.',
    para:'Casais e amigos', epoca:'Julho a janeiro', dias:'4 a 6 noites', inv:2},
-  {nome:'Fernando de Noronha', pagina:'fernando-de-noronha.html', onde:'Pernambuco', regiao:'Brasil', estilos:['nordeste','romantico','aventura'], emo:'🐢',
+  {nome:'Fernando de Noronha', pagina:'fernando-de-noronha.html', foto:'img/cards/fernando-de-noronha.jpg', onde:'Pernambuco', regiao:'Brasil', estilos:['nordeste','romantico','aventura'], emo:'🐢',
    desc:'Baía do Sancho, mergulho com tartarugas e golfinhos e natureza preservada. Uma viagem para a vida.',
    para:'Casais e amantes de mergulho', epoca:'Agosto a janeiro', dias:'4 a 6 noites', inv:3},
 
   /* ---------- CARIBE ---------- */
-  {nome:'Punta Cana', pagina:'punta-cana.html', onde:'República Dominicana', regiao:'Caribe', estilos:['caribe','resorts','romantico','familia'], emo:'🌴',
+  {nome:'Punta Cana', pagina:'punta-cana.html', foto:'img/cards/punta-cana.jpg', onde:'República Dominicana', regiao:'Caribe', estilos:['caribe','resorts','romantico','familia'], emo:'🌴',
    desc:'Resorts all inclusive pé na areia, mar azul e passeios para Isla Saona. O Caribe mais prático para brasileiros.',
    para:'Casais e famílias', epoca:'Dezembro a abril', dias:'7 noites', inv:2},
-  {nome:'Cancún e Riviera Maya', pagina:'cancun.html', onde:'México', regiao:'Caribe', estilos:['caribe','resorts','historia'], emo:'🇲🇽',
+  {nome:'Cancún e Riviera Maya', pagina:'cancun.html', foto:'img/cards/cancun.jpg', onde:'México', regiao:'Caribe', estilos:['caribe','resorts','historia'], emo:'🇲🇽',
    desc:'Zona hoteleira, Playa del Carmen, cenotes, parques como Xcaret e as ruínas maias de Chichén Itzá e Tulum.',
    para:'Casais, famílias e amigos', epoca:'Dezembro a abril', dias:'7 a 8 noites', inv:3},
-  {nome:'San Andrés', pagina:'san-andres.html', onde:'Colômbia', regiao:'Caribe', estilos:['caribe'], emo:'🌊',
+  {nome:'San Andrés', pagina:'san-andres.html', foto:'img/cards/san-andres.jpg', onde:'Colômbia', regiao:'Caribe', estilos:['caribe'], emo:'🌊',
    desc:'O "mar de sete cores", passeios de barco e compras com preços bons. Um Caribe com ótimo custo-benefício.',
    para:'Casais, amigos e famílias', epoca:'Dezembro a abril', dias:'5 a 7 noites', inv:2},
-  {nome:'Curaçao', pagina:'curacao.html', onde:'Caribe holandês', regiao:'Caribe', estilos:['caribe','historia'], emo:'🏘️',
+  {nome:'Curaçao', pagina:'curacao.html', foto:'img/cards/curacao.jpg', onde:'Caribe holandês', regiao:'Caribe', estilos:['caribe','historia'], emo:'🏘️',
    desc:'Willemstad com suas casinhas coloridas, praias pequenas e lindas e mergulho de primeira.',
    para:'Casais e quem gosta de mergulho', epoca:'O ano todo', dias:'7 noites', inv:3},
-  {nome:'Aruba', pagina:'aruba.html', onde:'Caribe holandês', regiao:'Caribe', estilos:['caribe','romantico'], emo:'🦩',
+  {nome:'Aruba', pagina:'aruba.html', foto:'img/cards/aruba.jpg', onde:'Caribe holandês', regiao:'Caribe', estilos:['caribe','romantico'], emo:'🦩',
    desc:'Eagle Beach, os flamingos, brisa constante e uma ilha segura e organizada.',
    para:'Casais e famílias', epoca:'O ano todo', dias:'7 noites', inv:3},
 
   /* ---------- RESORTS ALL INCLUSIVE ---------- */
-  {nome:'Resorts em Praia do Forte e Sauípe', pagina:'resorts-praia-do-forte.html', onde:'Mata de São João · Bahia', regiao:'Brasil', estilos:['resorts','familia','nordeste'], emo:'🍹',
+  {nome:'Resorts em Praia do Forte e Sauípe', pagina:'resorts-praia-do-forte.html', foto:'img/cards/resorts-praia-do-forte.jpg', onde:'Mata de São João · Bahia', regiao:'Brasil', estilos:['resorts','familia','nordeste'], emo:'🍹',
    desc:'Iberostar, Grand Palladium, Sauípe Ala Mar, Ala Terra e Brisa: o maior polo de resorts do Brasil, perto de Salvador.',
    para:'Famílias e casais', epoca:'O ano todo (mais sol de setembro a março)', dias:'5 a 7 noites', inv:2},
-  {nome:'Resorts em Porto de Galinhas', pagina:'resorts-porto-de-galinhas.html', onde:'Ipojuca · Pernambuco', regiao:'Brasil', estilos:['resorts','familia'], emo:'🏝️',
+  {nome:'Resorts em Porto de Galinhas', pagina:'resorts-porto-de-galinhas.html', foto:'img/cards/resorts-porto-de-galinhas.jpg', onde:'Ipojuca · Pernambuco', regiao:'Brasil', estilos:['resorts','familia'], emo:'🏝️',
    desc:'Enotel, Ocaporã, Summerville e outros, em praias como Muro Alto, com piscinas enormes e mar calmo.',
    para:'Famílias e casais', epoca:'Setembro a março', dias:'5 a 7 noites', inv:3},
-  {nome:'Resorts Vila Galé', pagina:'resorts-vila-gale.html', onde:'Alagoas, Ceará e outros', regiao:'Brasil', estilos:['resorts','familia'], emo:'👨‍👩‍👧',
+  {nome:'Resorts Vila Galé', pagina:'resorts-vila-gale.html', foto:'img/cards/resorts-vila-gale.jpg', onde:'Alagoas, Ceará e outros', regiao:'Brasil', estilos:['resorts','familia'], emo:'👨‍👩‍👧',
    desc:'Rede com ótimo custo-benefício e clube infantil. Destaque para o Vila Galé Alagoas e o Vila Galé Cumbuco.',
    para:'Famílias com crianças', epoca:'Setembro a março', dias:'5 a 7 noites', inv:2},
-  {nome:'Resorts em Natal', pagina:'resorts-natal.html', onde:'Rio Grande do Norte', regiao:'Brasil', estilos:['resorts'], emo:'☀️',
+  {nome:'Resorts em Natal', pagina:'resorts-natal.html', foto:'img/cards/resorts-natal.jpg', onde:'Rio Grande do Norte', regiao:'Brasil', estilos:['resorts'], emo:'☀️',
    desc:'Wish, Serhs, Ocean Palace e Costeira Palace, com fácil acesso às dunas e aos passeios de buggy.',
    para:'Famílias e casais', epoca:'Agosto a março', dias:'5 a 7 noites', inv:2},
-  {nome:'Resorts no Ceará', pagina:'resorts-ceara.html', onde:'Beberibe e Cumbuco', regiao:'Brasil', estilos:['resorts','familia'], emo:'🌞',
+  {nome:'Resorts no Ceará', pagina:'resorts-ceara.html', foto:'img/cards/resorts-ceara.jpg', onde:'Beberibe e Cumbuco', regiao:'Brasil', estilos:['resorts','familia'], emo:'🌞',
    desc:'Coliseum em Beberibe e Vila Galé Cumbuco: sol quase garantido no segundo semestre e muita estrutura.',
    para:'Famílias e casais', epoca:'Julho a janeiro', dias:'5 a 7 noites', inv:2},
-  {nome:'Cana Brava Resort', pagina:'cana-brava.html', onde:'Ilhéus · Bahia', regiao:'Brasil', estilos:['resorts','familia'], emo:'🌿',
+  {nome:'Cana Brava Resort', pagina:'cana-brava.html', foto:'img/cards/cana-brava.jpg', onde:'Ilhéus · Bahia', regiao:'Brasil', estilos:['resorts','familia'], emo:'🌿',
    desc:'All inclusive com muita natureza, ótima estrutura para crianças e um dos favoritos dos nossos clientes.',
    para:'Famílias com crianças', epoca:'Setembro a março', dias:'5 a 7 noites', inv:2},
 
@@ -284,72 +286,72 @@ var DESTINOS = [
   {nome:'Disney e Orlando', onde:'Flórida · Estados Unidos', regiao:'Estados Unidos', estilos:['familia'], emo:'🏰',
    desc:'Parques da Disney e da Universal, compras e muita magia. Também temos o Grupo Disney com guias, todo ano.',
    para:'Famílias e adolescentes', epoca:'O ano todo (grupo em julho)', dias:'10 a 17 dias', inv:3, pagina:'disney.html'},
-  {nome:'Gramado e Canela', pagina:'gramado.html', onde:'Serra Gaúcha · RS', regiao:'Brasil', estilos:['familia','romantico'], emo:'🍫',
+  {nome:'Gramado e Canela', pagina:'gramado.html', foto:'img/cards/gramado.jpg', onde:'Serra Gaúcha · RS', regiao:'Brasil', estilos:['familia','romantico'], emo:'🍫',
    desc:'Snowland, Mini Mundo, parques, chocolates e o Natal Luz. Perto de casa e encantador em qualquer época.',
    para:'Famílias e casais', epoca:'O ano todo (Natal Luz de outubro a janeiro)', dias:'3 a 4 noites', inv:1},
-  {nome:'Foz do Iguaçu', pagina:'foz-do-iguacu.html', onde:'Paraná', regiao:'Brasil', estilos:['familia','aventura'], emo:'💧',
+  {nome:'Foz do Iguaçu', pagina:'foz-do-iguacu.html', foto:'img/cards/foz-do-iguacu.jpg', onde:'Paraná', regiao:'Brasil', estilos:['familia','aventura'], emo:'💧',
    desc:'Cataratas dos lados brasileiro e argentino, Parque das Aves, Itaipu e compras no Paraguai.',
    para:'Famílias e todas as idades', epoca:'O ano todo', dias:'3 a 4 noites', inv:1},
 
   /* ---------- NEVE ---------- */
-  {nome:'Santiago do Chile', pagina:'santiago.html', onde:'Chile', regiao:'América do Sul', estilos:['neve','historia'], emo:'⛷️',
+  {nome:'Santiago do Chile', pagina:'santiago.html', foto:'img/cards/santiago.jpg', onde:'Chile', regiao:'América do Sul', estilos:['neve','historia'], emo:'⛷️',
    desc:'Estações de esqui de Valle Nevado e Farellones a poucas horas, vinícolas, boa gastronomia e compras.',
    para:'Casais, famílias e amigos', epoca:'Junho a setembro para neve', dias:'4 a 6 noites', inv:2},
-  {nome:'Bariloche', pagina:'bariloche.html', onde:'Argentina', regiao:'América do Sul', estilos:['neve','romantico','familia'], emo:'🏔️',
+  {nome:'Bariloche', pagina:'bariloche.html', foto:'img/cards/bariloche.jpg', onde:'Argentina', regiao:'América do Sul', estilos:['neve','romantico','familia'], emo:'🏔️',
    desc:'Cerro Catedral, lagos, Circuito Chico e as famosas chocolaterias. Clássico das férias de inverno.',
    para:'Famílias e casais', epoca:'Julho a setembro para neve', dias:'5 a 7 noites', inv:2},
-  {nome:'Ushuaia', pagina:'ushuaia.html', onde:'Argentina', regiao:'América do Sul', estilos:['neve','aventura'], emo:'🐧',
+  {nome:'Ushuaia', pagina:'ushuaia.html', foto:'img/cards/ushuaia.jpg', onde:'Argentina', regiao:'América do Sul', estilos:['neve','aventura'], emo:'🐧',
    desc:'A cidade do fim do mundo: Trem do Fim do Mundo, Canal de Beagle, pinguins e neve no inverno.',
    para:'Casais e aventureiros', epoca:'Junho a setembro para neve', dias:'4 a 5 noites', inv:2},
 
   /* ---------- ROMÂNTICO ---------- */
-  {nome:'Trancoso', pagina:'trancoso.html', onde:'Bahia', regiao:'Brasil', estilos:['romantico','nordeste'], emo:'🕯️',
+  {nome:'Trancoso', pagina:'trancoso.html', foto:'img/cards/trancoso.jpg', onde:'Bahia', regiao:'Brasil', estilos:['romantico','nordeste'], emo:'🕯️',
    desc:'O Quadrado iluminado à noite, praias de falésias e pousadas boutique cheias de charme.',
    para:'Casais e lua de mel', epoca:'Setembro a março', dias:'4 a 6 noites', inv:3},
-  {nome:'Taíba', pagina:'taiba.html', onde:'Ceará', regiao:'Brasil', estilos:['romantico','nordeste'], emo:'🌾',
+  {nome:'Taíba', pagina:'taiba.html', foto:'img/cards/taiba.jpg', onde:'Ceará', regiao:'Brasil', estilos:['romantico','nordeste'], emo:'🌾',
    desc:'Vila de pescadores tranquila, falésias, lagoas e hotéis boutique para desconectar a dois.',
    para:'Casais', epoca:'Julho a janeiro', dias:'4 a 6 noites', inv:2},
-  {nome:'Aquiraz', pagina:'aquiraz.html', onde:'Ceará', regiao:'Brasil', estilos:['romantico','nordeste','resorts'], emo:'🥂',
+  {nome:'Aquiraz', pagina:'aquiraz.html', foto:'img/cards/aquiraz.jpg', onde:'Ceará', regiao:'Brasil', estilos:['romantico','nordeste','resorts'], emo:'🥂',
    desc:'Praias calmas a 30 km de Fortaleza, com hotéis boutique e resorts de alto padrão.',
    para:'Casais', epoca:'Julho a janeiro', dias:'5 a 7 noites', inv:2},
-  {nome:'Mendoza', pagina:'mendoza.html', onde:'Argentina', regiao:'América do Sul', estilos:['romantico','historia'], emo:'🍇',
+  {nome:'Mendoza', pagina:'mendoza.html', foto:'img/cards/mendoza.jpg', onde:'Argentina', regiao:'América do Sul', estilos:['romantico','historia'], emo:'🍇',
    desc:'Vinícolas aos pés dos Andes, almoços harmonizados e paisagens incríveis. Voo curto e ótimo custo.',
    para:'Casais e amigos', epoca:'O ano todo (vindima em março)', dias:'4 a 5 noites', inv:2},
 
   /* ---------- HISTÓRIA, CULTURA E GASTRONOMIA ---------- */
-  {nome:'Cidades históricas de Minas', pagina:'minas-historicas.html', onde:'Minas Gerais', regiao:'Brasil', estilos:['historia'], emo:'⛪',
+  {nome:'Cidades históricas de Minas', pagina:'minas-historicas.html', foto:'img/cards/minas-historicas.jpg', onde:'Minas Gerais', regiao:'Brasil', estilos:['historia'], emo:'⛪',
    desc:'Ouro Preto, Tiradentes, Mariana e Inhotim: igrejas barrocas, ruas de pedra e a melhor comida mineira.',
    para:'Casais e melhor idade', epoca:'Abril a setembro', dias:'5 a 7 noites', inv:1},
-  {nome:'Rio de Janeiro Imperial', pagina:'rio-imperial.html', onde:'Rio, Petrópolis, Paraty e Conservatória', regiao:'Brasil', estilos:['historia'], emo:'👑', grupo:true,
+  {nome:'Rio de Janeiro Imperial', pagina:'rio-imperial.html', foto:'img/cards/rio-imperial.jpg', onde:'Rio, Petrópolis, Paraty e Conservatória', regiao:'Brasil', estilos:['historia'], emo:'👑', grupo:true,
    desc:'Roteiro em grupo com guia pelas cidades do Brasil Império, com aéreo saindo de Porto Alegre.',
    para:'Melhor idade e quem gosta de história', epoca:'O ano todo', dias:'10 dias', inv:2},
-  {nome:'Rio de Janeiro', pagina:'rio-de-janeiro.html', onde:'Rio de Janeiro', regiao:'Brasil', estilos:['nordeste','romantico','familia'], emo:'🗻',
+  {nome:'Rio de Janeiro', pagina:'rio-de-janeiro.html', foto:'img/cards/rio-de-janeiro.jpg', onde:'Rio de Janeiro', regiao:'Brasil', estilos:['nordeste','romantico','familia'], emo:'🗻',
    desc:'Cristo Redentor, Pão de Açúcar, Copacabana, Ipanema e o pôr do sol no Arpoador.',
    para:'Todas as idades', epoca:'O ano todo', dias:'4 a 6 noites', inv:2},
-  {nome:'São Paulo', pagina:'sao-paulo.html', onde:'São Paulo', regiao:'Brasil', estilos:['historia'], emo:'🍝',
+  {nome:'São Paulo', pagina:'sao-paulo.html', foto:'img/cards/sao-paulo.jpg', onde:'São Paulo', regiao:'Brasil', estilos:['historia'], emo:'🍝',
    desc:'Museus, teatros, musicais e a gastronomia mais variada do país. Temos roteiro com grupo acompanhado.',
    para:'Casais, amigos e melhor idade', epoca:'O ano todo', dias:'3 a 5 noites', inv:2, grupo:true},
-  {nome:'Buenos Aires', pagina:'buenos-aires.html', onde:'Argentina', regiao:'América do Sul', estilos:['historia','romantico'], emo:'💃',
+  {nome:'Buenos Aires', pagina:'buenos-aires.html', foto:'img/cards/buenos-aires.jpg', onde:'Argentina', regiao:'América do Sul', estilos:['historia','romantico'], emo:'💃',
    desc:'Show de tango, parrillas, Recoleta, Caminito e Puerto Madero. Uma Europa pertinho de casa.',
    para:'Casais e amigos', epoca:'O ano todo', dias:'4 a 5 noites', inv:1},
-  {nome:'Peru e Machu Picchu', pagina:'peru.html', onde:'Lima e Cusco', regiao:'América do Sul', estilos:['historia','aventura'], emo:'🦙',
+  {nome:'Peru e Machu Picchu', pagina:'peru.html', foto:'img/cards/peru.jpg', onde:'Lima e Cusco', regiao:'América do Sul', estilos:['historia','aventura'], emo:'🦙',
    desc:'Uma das cidades perdidas mais famosas do mundo, Vale Sagrado, Cusco e a premiada gastronomia de Lima.',
    para:'Casais e amigos', epoca:'Abril a outubro', dias:'7 a 8 noites', inv:2},
 
   /* ---------- AVENTURA E NATUREZA ---------- */
-  {nome:'Jalapão', pagina:'jalapao.html', onde:'Tocantins', regiao:'Brasil', estilos:['aventura'], emo:'🚙',
+  {nome:'Jalapão', pagina:'jalapao.html', foto:'img/cards/jalapao.jpg', onde:'Tocantins', regiao:'Brasil', estilos:['aventura'], emo:'🚙',
    desc:'Fervedouros onde não dá para afundar, dunas douradas, cachoeiras e expedição de 4x4.',
    para:'Amigos e aventureiros', epoca:'Maio a setembro', dias:'5 a 6 noites', inv:2},
-  {nome:'Chapada Diamantina', pagina:'chapada-diamantina.html', onde:'Bahia', regiao:'Brasil', estilos:['aventura'], emo:'⛰️',
+  {nome:'Chapada Diamantina', pagina:'chapada-diamantina.html', foto:'img/cards/chapada-diamantina.jpg', onde:'Bahia', regiao:'Brasil', estilos:['aventura'], emo:'⛰️',
    desc:'Morro do Pai Inácio, Cachoeira da Fumaça, grutas com poços azuis e trilhas para todos os níveis.',
    para:'Amigos e casais', epoca:'Abril a outubro', dias:'5 a 6 noites', inv:2},
-  {nome:'Bonito', pagina:'bonito.html', onde:'Mato Grosso do Sul', regiao:'Brasil', estilos:['aventura','familia'], emo:'🐟',
+  {nome:'Bonito', pagina:'bonito.html', foto:'img/cards/bonito.jpg', onde:'Mato Grosso do Sul', regiao:'Brasil', estilos:['aventura','familia'], emo:'🐟',
    desc:'Flutuação em rios cristalinos entre peixes, grutas, cachoeiras e o Buraco das Araras.',
    para:'Famílias e casais', epoca:'O ano todo', dias:'4 a 5 noites', inv:2},
-  {nome:'Amazônia', pagina:'amazonia.html', onde:'Manaus · Amazonas', regiao:'Brasil', estilos:['aventura'], emo:'🌳',
+  {nome:'Amazônia', pagina:'amazonia.html', foto:'img/cards/amazonia.jpg', onde:'Manaus · Amazonas', regiao:'Brasil', estilos:['aventura'], emo:'🌳',
    desc:'Hotéis de selva, Encontro das Águas, botos e o Teatro Amazonas. Temos roteiro em grupo com guia.',
    para:'Casais, amigos e melhor idade', epoca:'O ano todo', dias:'5 a 7 noites', inv:2, grupo:true},
-  {nome:'Lençóis Maranhenses', pagina:'lencois-maranhenses.html', onde:'Maranhão', regiao:'Brasil', estilos:['aventura','nordeste'], emo:'🏝️',
+  {nome:'Lençóis Maranhenses', pagina:'lencois-maranhenses.html', foto:'img/cards/lencois-maranhenses.jpg', onde:'Maranhão', regiao:'Brasil', estilos:['aventura','nordeste'], emo:'🏝️',
    desc:'Lagoas de água doce entre dunas brancas a perder de vista, passeios de 4x4 e sobrevoo.',
    para:'Casais e amigos', epoca:'Junho a setembro', dias:'4 a 5 noites', inv:2}
 ];
@@ -388,7 +390,7 @@ var DESTINOS = [
     if (d.grupo) btns += '<a class="btn btn-linha-azul" href="'+GRUPOS+'" target="_blank" rel="noopener">Ver grupo</a>';
     btns += '<a class="btn btn-ouro" href="'+wpp('Olá! Vi no guia de destinos do site e tenho interesse em '+d.nome+'. Pode me mandar uma sugestão?')+'" target="_blank" rel="noopener">Quero uma sugestão</a>';
     return '<article class="dest e-'+e.id+'">'+
-      '<div class="topo-d"'+fotoCss(d.foto)+'><span class="regiao">'+esc(d.regiao)+'</span><span class="emo">'+d.emo+'</span></div>'+
+      '<div class="topo-d'+(d.foto?' com-foto':'')+'"'+fotoCss(d.foto)+'><span class="regiao">'+esc(d.regiao)+'</span>'+(d.foto?'':'<span class="emo">'+d.emo+'</span>')+'</div>'+
       '<div class="corpo"><h3>'+esc(d.nome)+'</h3><div class="onde">'+esc(d.onde)+'</div>'+
       '<p class="desc">'+esc(d.desc)+'</p>'+
       '<div class="acoes">'+btns+'</div></div></article>';
