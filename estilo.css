@@ -277,3 +277,5 @@ form .linha{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .hoteis-cta p{color:var(--cinza);margin-bottom:16px}
 
 img.foto{display:block;width:100%;height:220px;object-fit:cover}
+.precos-coluna .preco b{font-size:26px;white-space:nowrap}
+.precos-coluna .preco{padding:26px 14px}
