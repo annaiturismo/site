@@ -23,8 +23,8 @@ img{max-width:100%;display:block}
 .menu .btn-wpp{background:var(--azul);color:#fff}
 .menu .btn-wpp:hover{background:var(--azul-esc)}
 .abrir-menu{display:none;background:none;border:0;font-size:28px;color:var(--azul);cursor:pointer}
-@media(max-width:1120px){.menu a{font-size:14px;padding:8px 8px}.topo .logo img{height:44px}}
-@media(max-width:940px){
+@media(max-width:1240px){.menu a{font-size:14px;padding:8px 8px}.topo .logo img{height:44px}}
+@media(max-width:1100px){
   .abrir-menu{display:block}
   .menu{display:none;position:absolute;top:76px;left:0;right:0;background:var(--ouro);flex-direction:column;align-items:stretch;padding:12px 18px 20px;box-shadow:0 12px 20px rgba(0,0,0,.08)}
   .menu.aberto{display:flex}
@@ -315,3 +315,49 @@ img.foto{display:block;width:100%;height:220px;object-fit:cover}
 .dh-fotos img:nth-child(3){width:46%;height:56%;left:30%;bottom:0;transform:rotate(-1deg);z-index:3}
 .dh-fotos img:hover{transform:rotate(0) scale(1.04);z-index:4}
 @media(max-width:800px){.disney-home{grid-template-columns:1fr;padding:36px}.dh-fotos{height:300px}}
+/* seleção annaí */
+.sel-capa{background:radial-gradient(900px 420px at 85% 10%,rgba(255,184,28,.16),transparent 65%),linear-gradient(135deg,#071a3d,var(--azul-esc) 60%,var(--azul));color:#fff;text-align:center;padding:96px 0 84px}
+.sel-tag{display:inline-block;border:1.5px solid var(--ouro);color:var(--ouro);font-family:'Montserrat';font-weight:800;letter-spacing:.28em;padding:7px 16px;border-radius:6px;font-size:13px;margin-bottom:22px}
+.sel-capa h1{color:#fff;font-size:clamp(34px,5vw,56px);font-weight:800;margin-bottom:18px}
+.sel-capa h1 em{font-style:normal;color:var(--ouro)}
+.sel-capa p{max-width:700px;margin:0 auto;font-size:19px;opacity:.9}
+.sel-chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:34px}
+.sel-chips a{color:#fff;text-decoration:none;border:1.5px solid rgba(255,255,255,.35);padding:8px 18px;border-radius:999px;font-weight:700;font-size:15px;transition:.2s}
+.sel-chips a:hover{background:var(--ouro);border-color:var(--ouro);color:var(--azul-esc)}
+.sel-intro{background:#fff;padding:46px 0}
+.sel-pilares{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;text-align:center}
+.sel-pilares b{font-family:'Montserrat';color:var(--azul-esc);font-size:18px;display:block;margin-bottom:6px}
+.sel-pilares b::before{content:"✦ ";color:var(--ouro-esc)}
+.sel-pilares p{color:var(--cinza);font-size:16px}
+.sel-lista{padding-top:64px}
+.sel-regiao{margin-bottom:64px;scroll-margin-top:96px}
+.sel-regiao:last-child{margin-bottom:0}
+.sel-regiao>h2{font-size:clamp(26px,3vw,34px);margin-bottom:26px;display:flex;align-items:center;gap:16px}
+.sel-regiao>h2::after{content:"";flex:1;height:2px;background:linear-gradient(90deg,var(--ouro),transparent)}
+.hoteis-sel{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.hotel-sel{background:#fff;border-radius:var(--raio);overflow:hidden;box-shadow:var(--sombra);display:flex;flex-direction:column;scroll-margin-top:96px;transition:.25s}
+.hotel-sel:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(10,38,84,.16)}
+.hotel-foto{position:relative;aspect-ratio:3/2;background:linear-gradient(135deg,var(--azul-esc),var(--azul))}
+.hotel-foto img{width:100%;height:100%;object-fit:cover}
+.sem-foto{position:absolute;inset:0;display:grid;place-items:center;padding:20px;text-align:center;color:rgba(255,255,255,.85);font-family:'Montserrat';font-weight:800;font-size:20px;letter-spacing:.02em}
+.hotel-estilo{position:absolute;left:14px;top:14px;background:rgba(7,26,61,.82);color:var(--ouro);font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:5px 11px;border-radius:6px}
+.hotel-txt{padding:24px 26px 28px;display:flex;flex-direction:column;flex:1}
+.hotel-txt small{color:var(--ouro-esc);font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.hotel-txt h3{font-size:21px;margin:6px 0 10px}
+.hotel-txt p{color:var(--cinza);font-size:16px;flex:1}
+.hotel-itens{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 20px}
+.hotel-itens li{background:var(--azul-claro);color:var(--azul-esc);font-size:13px;font-weight:700;padding:4px 10px;border-radius:999px}
+.hotel-sel .btn{justify-content:center;padding:13px 20px;font-size:15px}
+@media(max-width:980px){.hoteis-sel{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.hoteis-sel,.sel-pilares{grid-template-columns:1fr}.sel-pilares{gap:18px}.sel-capa{padding:64px 0 56px}}
+
+/* chamada da seleção na página inicial */
+.sel-home{background:linear-gradient(135deg,#071a3d,var(--azul-esc));color:#fff;border-radius:28px;padding:56px;display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center;position:relative;overflow:hidden}
+.sel-home::before{content:"";position:absolute;inset:0;background:radial-gradient(500px 260px at 90% 10%,rgba(255,184,28,.2),transparent 70%);pointer-events:none}
+.sel-home h2{color:#fff;font-size:clamp(28px,3.5vw,42px);margin:14px 0}
+.sel-home h2 em{font-style:normal;color:var(--ouro)}
+.sel-home p{opacity:.9;margin-bottom:26px}
+.sel-home ul{list-style:none;position:relative}
+.sel-home li{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.14);font-family:'Montserrat';font-weight:700}
+.sel-home li small{display:block;font-family:'Nunito Sans',system-ui,sans-serif;font-weight:400;opacity:.7;font-size:14px}
+@media(max-width:800px){.sel-home{grid-template-columns:1fr;padding:36px}}
