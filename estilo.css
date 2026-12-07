@@ -283,7 +283,7 @@ img.foto{display:block;width:100%;height:220px;object-fit:cover}
 /* Galeria de fotos das páginas de destino */
 .galeria{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:200px;gap:12px}
 .gal-item{display:block;border-radius:14px;overflow:hidden;box-shadow:var(--sombra);background:var(--azul-claro)}
-.gal-item:first-child{grid-column:span 2;grid-row:span 2}
+.galeria .gal-item:first-child{grid-column:span 2;grid-row:span 2}
 .gal-item img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s}
 .gal-item:hover img{transform:scale(1.05)}
 @media(max-width:800px){.galeria{grid-template-columns:1fr 1fr;grid-auto-rows:150px}}
@@ -361,3 +361,20 @@ img.foto{display:block;width:100%;height:220px;object-fit:cover}
 .sel-home li{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.14);font-family:'Montserrat';font-weight:700}
 .sel-home li small{display:block;font-family:'Nunito Sans',system-ui,sans-serif;font-weight:400;opacity:.7;font-size:14px}
 @media(max-width:800px){.sel-home{grid-template-columns:1fr;padding:36px}}
+
+/* ---------- Páginas de resorts por estado ---------- */
+.lightbox.um .lb-ant,.lightbox.um .lb-prox,.lightbox.um .lb-cont{display:none}
+.regioes.r1{grid-template-columns:minmax(0,640px);justify-content:center}
+.regioes.r2{grid-template-columns:1fr 1fr}
+.regiao-c .aero{margin-top:12px;padding-top:12px;border-top:1px solid #e3e7ef;color:var(--azul-esc);font-size:14px}
+.resort-reg{font-size:24px;margin:46px 0 18px;padding-left:14px;border-left:5px solid var(--ouro);scroll-margin-top:96px}
+.resort-reg:first-of-type{margin-top:6px}
+.resort .hotel-foto a{display:block;width:100%;height:100%;cursor:zoom-in}
+.resort .fotos-n{position:absolute;right:12px;bottom:12px;background:rgba(7,26,61,.78);color:#fff;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;pointer-events:none}
+.resort-minis{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:6px 6px 0}
+.resort-minis a{aspect-ratio:3/2;overflow:hidden;border-radius:6px;cursor:zoom-in}
+.resort-minis img{width:100%;height:100%;object-fit:cover;transition:.25s}
+.resort-minis a:hover img{transform:scale(1.06)}
+@media(max-width:700px){.regioes.r2{grid-template-columns:1fr}}
+.resort .gal-item{border-radius:0;box-shadow:none}
+.resort-minis .gal-item{border-radius:6px}

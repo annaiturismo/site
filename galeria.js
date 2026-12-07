@@ -1,8 +1,11 @@
 /* Galeria de fotos das páginas de destino: abre a foto em tela cheia,
    com setas, teclado e arrastar no celular. */
 (function(){
-  var itens = [].slice.call(document.querySelectorAll('.gal-item'));
-  if (!itens.length) return;
+  var todos = [].slice.call(document.querySelectorAll('.gal-item'));
+  if (!todos.length) return;
+  var itens = todos;
+  // Em páginas com vários hotéis, cada card ([data-gal]) tem a sua própria sequência de fotos.
+  function grupo(a){ var g = a.closest('[data-gal]'); return g ? [].slice.call(g.querySelectorAll('.gal-item')) : todos; }
   var atual = 0, x0 = null;
   var lb = document.createElement('div');
   lb.className = 'lightbox';
@@ -20,11 +23,11 @@
     img.alt = itens[atual].querySelector('img').alt;
     cont.textContent = (atual + 1) + ' / ' + itens.length;
   }
-  function abre(i){ mostra(i); lb.classList.add('aberto'); document.body.style.overflow = 'hidden'; }
+  function abre(i){ lb.classList.toggle('um', itens.length < 2); mostra(i); lb.classList.add('aberto'); document.body.style.overflow = 'hidden'; }
   function fecha(){ lb.classList.remove('aberto'); document.body.style.overflow = ''; }
 
-  itens.forEach(function(a, i){
-    a.addEventListener('click', function(e){ e.preventDefault(); abre(i); });
+  todos.forEach(function(a){
+    a.addEventListener('click', function(e){ e.preventDefault(); itens = grupo(a); abre(itens.indexOf(a)); });
   });
   lb.querySelector('.lb-fechar').onclick = fecha;
   lb.querySelector('.lb-ant').onclick = function(e){ e.stopPropagation(); mostra(atual - 1); };
