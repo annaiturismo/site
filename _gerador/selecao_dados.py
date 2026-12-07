@@ -114,7 +114,7 @@ HOTEIS = [
             ('Gastronomia', 'Restaurantes do resort e experiências exclusivas.'),
             ('Design assinado', 'Projeto arquitetônico e paisagismo de nomes renomados.'),
         ],
-        'destino': ('taiba.html', 'Guia de Taíba'),
+        'destino': ('fortaleza.html', 'Guia de Fortaleza e litoral do Ceará'),
         'voo': 'Voo de Porto Alegre para Fortaleza e cerca de 1h15 de carro até o resort.',
         'video': '',
     },
