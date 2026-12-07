@@ -32,7 +32,7 @@ ESTADOS = [
   dict(slug='sauipe-sol', regiao='litoral-norte', nome='Sauípe Sol Grand Premium', local='Costa do Sauípe, BA',
        txt='Pensado para famílias, à beira-mar, com piscina climatizada exclusiva, noites temáticas e uma seleção especial de bebidas e sobremesas.',
        itens=['Grand Premium', 'Famílias', 'Piscina climatizada']),
-  dict(slug='sauipe-mar', regiao='litoral-norte', nome='Sauípe Ala Mar', local='Costa do Sauípe, BA', fav=True,
+  dict(slug='sauipe-mar', regiao='litoral-norte', nome='Sauípe Mar Premium (antigo Ala Mar)', local='Costa do Sauípe, BA', fav=True,
        txt='Um dos resorts que a Annaí mais vende. Ambientado nas grandes navegações, com piscina com bar molhado, piscina infantil, cafeteria 24 horas e acarajé todos os dias.',
        itens=['Premium', 'Pé na areia', 'Sabores baianos']),
   dict(slug='vila-gale-mares', regiao='litoral-norte', nome='Vila Galé Marés', local='Guarajuba, Camaçari, BA',
@@ -91,12 +91,14 @@ ESTADOS = [
 {
  'slug': 'resorts-pernambuco', 'uf': 'PE', 'estado': 'Pernambuco', 'nome_curto': 'em Pernambuco',
  'capa': 'img/resorts/enotel-porto-de-galinhas/01.jpg',
- 'frase': 'Os resorts de Porto de Galinhas, Muro Alto e Cupe, com piscinas naturais e mar calmo a uma hora do Recife.',
+ 'frase': 'Os resorts de Porto de Galinhas, Muro Alto e Cupe, com piscinas naturais e mar calmo, e o Vila Galé no Cabo de Santo Agostinho.',
  'card': 'Enotel, Westin, Summerville, Marupiara, Ocaporã e Marulhos, em Porto de Galinhas e Muro Alto.',
  'sol': 'Setembro a março', 'temp': 'AAMBBBABMMMA',
  'regioes': [
   ('porto-de-galinhas', 'Porto de Galinhas, Muro Alto e Cupe', 'Praias de mar calmo, protegidas por recifes, a poucos minutos da vila de Porto de Galinhas.',
    'Aeroporto do Recife (REC), a cerca de 50 a 60 km, com aproximadamente 1 hora de traslado.'),
+  ('cabo', 'Cabo de Santo Agostinho', 'Praias calmas na baía de Suape, entre o Recife e Porto de Galinhas, com muita natureza e história.',
+   'Aeroporto do Recife (REC), a cerca de 45 minutos de traslado.'),
  ],
  'hoteis': [
   dict(slug='enotel-porto-de-galinhas', regiao='porto-de-galinhas', nome='Enotel Porto de Galinhas', local='Porto de Galinhas, PE',
@@ -117,6 +119,9 @@ ESTADOS = [
   dict(slug='marulhos', regiao='porto-de-galinhas', nome='Marulhos Resort by MAI', local='Praia de Muro Alto, PE',
        txt='Pé na areia em Muro Alto, com 40 mil m², cinco piscinas, kids club e quartos com varanda. A praia do Cupe fica a 10 minutos a pé.',
        itens=['Pé na areia', '5 piscinas', 'Kids club']),
+  dict(slug='vila-gale-cabo', regiao='cabo', nome='Vila Galé Cabo', local='Vila Suape, Cabo de Santo Agostinho, PE',
+       txt='Em um dos cenários mais bonitos do litoral pernambucano, a cerca de 45 minutos do aeroporto do Recife. Bom para descansar com calma e fazer caminhadas, esportes aquáticos e passeio de catamarã pelo rio Massangana.',
+       itens=['Natureza', 'Catamarã', 'Sossego']),
  ],
 },
 {
