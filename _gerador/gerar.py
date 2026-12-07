@@ -34,10 +34,10 @@ def galeria(d):
     return '''
 <section class="galeria-sec"><div class="wrap">
   <div class="titulo"><small>Fotos</small><h2>Conheça %s</h2><p>Toque nas fotos para ampliar.</p></div>
-  <div class="galeria">%s
+  <div class="galeria%s">%s
   </div>
 </div></section>
-''' % (nome, itens)
+''' % (nome, ' duas' if len(fotos) == 2 else '', itens)
 
 def pagina(d):
     nome = E(d['nome'])
