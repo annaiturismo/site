@@ -133,6 +133,15 @@ def pagina(d):
 </div></section>
 ''' % (E(d['sol']), E(d['tempo']), E(d['voo']), meses))
     h.append('''
+<section class="saidas-sec saidas" id="saidas" data-dest="%s" data-nome="%s" hidden><div class="wrap">
+  <div class="titulo"><small>Saídas promocionais</small><h2>Datas com voos promocionais saindo de Porto Alegre</h2>
+  <p>Datas com lugares reservados pela operadora parceira. Toque na data para consultar pelo WhatsApp.</p>
+  <span class="saidas-aviso">Vagas limitadas. Confirme a disponibilidade com nossos atendentes.</span></div>
+  <div class="saidas-conteudo"></div>
+  <p class="saidas-nota"><span class="saidas-atual"></span> As datas e a disponibilidade podem mudar a qualquer momento.</p>
+</div></section>
+''' % (d['slug'], E(d['nome'])))
+    h.append('''
 <section id="orcamento"><div class="wrap" style="max-width:720px">
   <div class="caixa">
     <h3>Quero um orçamento para %s</h3>
@@ -173,6 +182,7 @@ def pagina(d):
 })();
 </script>
 <script src="galeria.js" defer></script>
+<script src="saidas.js" defer></script>
 </body></html>
 ''' % ('"%s"' % d['nome'].replace('"', '')))
     return ''.join(h)
