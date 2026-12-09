@@ -102,6 +102,10 @@
   <span class="etiqueta">Guia de destinos</span>
   <h1>Ainda não sabe para onde ir?</h1>
   <p>Comece pelo tipo de viagem que você quer viver. A gente mostra os destinos que combinam com você, e a equipe da Annaí ajuda a fechar o roteiro ideal, sempre com saída de Porto Alegre.</p>
+  <div class="busca">
+    <form role="search"><span class="lupa" aria-hidden="true">🔍</span><input type="search" placeholder="Digite o destino: Maceió, Cancún, Gramado..." aria-label="Buscar destino" autocomplete="off"><button type="submit">Buscar</button></form>
+    <div class="busca-res" hidden></div>
+  </div>
   <div class="passos"><span><b>1.</b> Escolha o estilo</span><span><b>2.</b> Compare os destinos</span><span><b>3.</b> Peça sua sugestão</span></div>
 </div></div>
 
@@ -423,4 +427,6 @@ var DESTINOS = [
   render();
 })();
 </script>
+<script src="busca-indice.js" defer></script>
+<script src="busca.js" defer></script>
 </body></html>

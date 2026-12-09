@@ -400,3 +400,23 @@ img.foto{display:block;width:100%;height:220px;object-fit:cover}
 .saidas.todas .saida.extra{display:grid}
 .saida-mais{margin-top:20px}
 .saidas-nota{margin-top:18px;font-size:14px;color:var(--cinza)}
+
+/* busca de destinos */
+.busca{position:relative;max-width:620px}
+.busca form{display:flex;align-items:center;background:#fff;border-radius:999px;box-shadow:var(--sombra);padding:6px 6px 6px 20px;border:2px solid transparent}
+.busca form:focus-within{border-color:var(--ouro)}
+.busca .lupa{font-size:20px;margin-right:8px;opacity:.7}
+.busca form input{flex:1;border:0!important;box-shadow:none!important;outline:0;border-radius:0;font:inherit;font-size:17px;padding:10px 4px;background:transparent;color:var(--texto);min-width:0}
+.busca button{border:0;background:var(--azul);color:#fff;font-weight:800;border-radius:999px;padding:11px 22px;cursor:pointer;font:inherit;font-weight:800}
+.busca-res{position:absolute;left:0;right:0;top:calc(100% + 8px);background:#fff;border-radius:16px;box-shadow:0 18px 40px rgba(10,38,84,.18);overflow:hidden;z-index:40;text-align:left}
+.busca-item{display:block;padding:12px 20px;text-decoration:none;color:var(--texto);border-bottom:1px solid #eef1f6}
+.busca-item b{display:block;color:var(--azul-esc)}
+.busca-item small{color:var(--cinza);font-size:14px}
+.busca-item:hover,.busca-item.ativo{background:var(--azul-claro)}
+.busca-wpp{display:block;padding:12px 20px;font-size:15px;color:var(--cinza);text-decoration:none;background:#fafbfd}
+.busca-wpp b{color:#1f8f4e}
+.faixa-busca{background:var(--azul-claro);padding:34px 0}
+.faixa-busca .wrap{display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px}
+.faixa-busca h2{font-size:26px}
+.faixa-busca .busca{width:100%}
+.cabeca .busca{margin:22px auto 0}
