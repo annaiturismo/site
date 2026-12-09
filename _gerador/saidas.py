@@ -10,6 +10,8 @@ RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # aeroporto de chegada -> páginas de destino do site
 AEROPORTOS = {
     'MCZ': ['maceio', 'maragogi'],
+    'IOS': ['ilheus'],
+    'VIX': ['vitoria-vila-velha'],
     'REC': ['porto-de-galinhas', 'recife-olinda'],
     'JPA': ['joao-pessoa'],
     'NAT': ['natal'],
@@ -40,7 +42,7 @@ AEROPORTOS = {
 }
 CIDADE = {'MCZ': 'Maceió', 'REC': 'Recife', 'SSA': 'Salvador', 'BPS': 'Porto Seguro', 'GIG': 'Rio de Janeiro',
           'SDU': 'Rio de Janeiro', 'JPA': 'João Pessoa', 'NAT': 'Natal', 'AJU': 'Aracaju', 'FOR': 'Fortaleza',
-          'GRU': 'São Paulo', 'CGH': 'São Paulo', 'IOS': 'Ilhéus'}
+          'GRU': 'São Paulo', 'CGH': 'São Paulo', 'IOS': 'Ilhéus', 'VIX': 'Vitória'}
 
 def iso(d):
     dd, mm, aa = d.split('/')
