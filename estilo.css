@@ -441,3 +441,34 @@ a.hotel-foto{display:block;text-decoration:none}
 .video-box iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 @media(max-width:980px){.sel-dests{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.sel-dests{grid-template-columns:1fr}}
+/* Viagens selecionadas */
+.vs-lista{padding-top:20px}
+.viagem-sel{display:grid;grid-template-columns:1.05fr 1fr;background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 10px 30px rgba(10,38,84,.08);margin-bottom:34px;scroll-margin-top:110px}
+.viagem-sel:nth-child(even) .vs-foto{order:2}
+.vs-foto{min-height:340px;background:var(--foto) center/cover;position:relative}
+.vs-foto span{position:absolute;left:18px;top:18px;background:var(--ouro);color:var(--azul-esc);font-weight:800;font-family:'Montserrat',sans-serif;font-size:13px;padding:8px 14px;border-radius:999px}
+.vs-txt{padding:34px 36px}
+.vs-txt small{font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--ouro-esc);font-size:13px}
+.vs-txt h3{font-size:28px;margin:6px 0 12px;color:var(--azul)}
+.vs-txt p{color:var(--cinza);margin-bottom:14px}
+.vs-txt .lista{margin-bottom:22px}
+.vs-aviso{padding:34px 0 0}
+.vs-banner{display:flex;align-items:center;gap:22px;background:var(--azul);color:#fff;border-radius:20px;padding:14px 22px 14px 14px;text-decoration:none;box-shadow:0 10px 30px rgba(10,38,84,.15)}
+.vs-img{flex:none;width:130px;height:90px;border-radius:14px;background:var(--foto) center/cover}
+.vs-b-txt{flex:1;display:flex;flex-direction:column;gap:3px}
+.vs-b-txt small{color:var(--ouro);font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:12px}
+.vs-b-txt b{font-family:'Montserrat',sans-serif;font-size:21px}
+.vs-b-txt span{opacity:.9;font-size:15px}
+.vs-home{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.vs-home a{display:block;border-radius:20px;overflow:hidden;background:#fff;text-decoration:none;color:inherit;box-shadow:0 10px 30px rgba(10,38,84,.08);transition:.2s}
+.vs-home a:hover{transform:translateY(-4px)}
+.vs-home .f{height:190px;background:var(--foto) center/cover}
+.vs-home .t{padding:18px 20px}
+.vs-home small{color:var(--ouro-esc);font-weight:800;font-size:13px}
+.vs-home b{display:block;font-family:'Montserrat',sans-serif;color:var(--azul);font-size:19px;margin:4px 0}
+.vs-home span{color:var(--cinza);font-size:15px}
+@media(max-width:860px){
+  .viagem-sel{grid-template-columns:1fr}.viagem-sel:nth-child(even) .vs-foto{order:0}.vs-foto{min-height:230px}.vs-txt{padding:26px 22px}
+  .vs-banner{flex-wrap:wrap;padding:14px}.vs-img{width:100%;height:140px}.vs-banner .btn{width:100%;justify-content:center}
+  .vs-home{grid-template-columns:1fr}
+}

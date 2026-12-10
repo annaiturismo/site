@@ -4,6 +4,7 @@
 import html, os, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from destinos_dados import DESTINOS
+from gerar_viagens import aviso_destino
 
 E = html.escape
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -66,6 +67,7 @@ def pagina(d):
   </div>
 </div></div>
 ''' % (d['slug'], d['ancora'], E(d['tag']), nome, E(d['frase']), grupo_btn))
+    h.append(aviso_destino(d['slug']))
     h.append('''
 <section><div class="wrap dois porque">
   <div>
