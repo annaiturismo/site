@@ -52,4 +52,20 @@ VIAGENS = [
                 'Seguro viagem incluído'],
   'destinos': ['fernando-de-noronha'],
  },
+ {
+  'slug': 'jalapao',
+  'titulo': 'Jalapão',
+  'periodo': '08 a 15 de maio de 2027',
+  'duracao': '8 dias · 7 noites',
+  'cia': 'Azul',
+  'ate': '2027-05-08',
+  'foto': 'img/galeria/jalapao/01.jpg',
+  'texto': 'Uma expedição de 4x4 com guia especializado pelos fervedouros de água cristalina, as dunas douradas, '
+           'a Cachoeira da Formiga e a Lagoa do Japonês, com pousadas e refeições incluídas no Jalapão.',
+  'destaques': ['Chegada a Palmas às 10h20 e volta no início da noite',
+                'Veículo 4x4 com guia condutor especializado em off-road',
+                'Pousadas no Jalapão com café da manhã, almoço e jantar',
+                'Entradas nos atrativos, transfers e seguro viagem'],
+  'destinos': ['jalapao'],
+ },
 ]

@@ -459,7 +459,7 @@ a.hotel-foto{display:block;text-decoration:none}
 .vs-b-txt small{color:var(--ouro);font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:12px}
 .vs-b-txt b{font-family:'Montserrat',sans-serif;font-size:21px}
 .vs-b-txt span{opacity:.9;font-size:15px}
-.vs-home{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.vs-home{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
 .vs-home a{display:block;border-radius:20px;overflow:hidden;background:#fff;text-decoration:none;color:inherit;box-shadow:0 10px 30px rgba(10,38,84,.08);transition:.2s}
 .vs-home a:hover{transform:translateY(-4px)}
 .vs-home .f{height:190px;background:var(--foto) center/cover}
