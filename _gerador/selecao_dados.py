@@ -201,6 +201,13 @@ HOTEIS = [
         'destino': ('porto-de-galinhas.html', 'Guia de Porto de Galinhas'),
         'voo': 'Voo de Porto Alegre para Recife e cerca de 1 hora de carro até o resort.',
         'video': '',
+        'fotos_url': [
+            'https://contents.abreuonline.com/static/24/56/768/images/source46.jpg',
+            'https://contents.abreuonline.com/static/24/56/768/images/source13.jpg',
+            'https://contents.abreuonline.com/static/24/56/768/images/source40.jpg',
+            'https://contents.abreuonline.com/static/24/56/768/images/source16.jpg',
+            'https://contents.abreuonline.com/static/24/56/768/images/source20.jpg',
+        ],
     },
     {
         'slug': 'toca-da-coruja', 'regiao': 'rio-grande-do-norte',
