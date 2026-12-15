@@ -5,6 +5,8 @@
 #   python3 _gerador/fotos_selecao.py <slug> capa.jpg quarto.jpg banheiro.jpg gastronomia.jpg experiencia.jpg
 # A 1ª foto é a capa (card e topo da página). Sem fotos, a página mostra um fundo azul.
 #
+# Sem fotos próprias, dá para usar links de fotos do hotel em 'fotos_url' (capa primeiro).
+#
 # Vídeo: cole o link do YouTube em 'video' (ex.: 'https://www.youtube.com/watch?v=XXXXXXXXXXX').
 #
 # Depois de editar: python3 _gerador/gerar_selecao.py
@@ -67,6 +69,13 @@ HOTEIS = [
         'destino': ('maceio.html', 'Guia de Maceió e litoral de Alagoas'),
         'voo': 'Voo de Porto Alegre para Maceió e cerca de 40 minutos de carro até o hotel.',
         'video': '',
+        'fotos_url': [
+            'https://media.omnibees.com/Images/6018/Property/5221773.jpeg',
+            'https://media.omnibees.com/Images/6018/RoomTypes/5766473.jpg',
+            'https://media.omnibees.com/Images/6018/RoomTypes/5766474.jpg',
+            'https://media.omnibees.com/Images/6018/Property/254348.JPG',
+            'https://media.omnibees.com/Images/6018/Property/254338.JPG',
+        ],
     },
     {
         'slug': 'flor-de-lis', 'regiao': 'alagoas',

@@ -22,9 +22,18 @@ FONTES = '''<link rel="icon" href="img/selo.png">
 
 def fotos(h):
     pasta = os.path.join(RAIZ, 'img', 'selecao', h['slug'])
-    if not os.path.isdir(pasta):
-        return []
-    return sorted(f for f in os.listdir(pasta) if f.lower().endswith('.jpg'))
+    if os.path.isdir(pasta):
+        locais = sorted(f for f in os.listdir(pasta) if f.lower().endswith('.jpg'))
+        if locais:
+            return locais
+    # Sem fotos locais: usa os links das fotos do hotel (ex.: orçamento do Infotravel), como nas páginas de resorts
+    return list(h.get('fotos_url') or [])
+
+
+def src(h, f, mini=False):
+    if f.startswith('http'):
+        return f
+    return 'img/selecao/%s/%s%s' % (h['slug'], 'mini/' if mini else '', f)
 
 
 def pagina_hotel(h):
@@ -38,7 +47,7 @@ def youtube_id(url):
 
 def card(h):
     fs = fotos(h)
-    img = ('<img src="img/selecao/%s/mini/%s" alt="%s" loading="lazy">' % (h['slug'], fs[0], E(h['nome']))) if fs else \
+    img = ('<img src="%s" alt="%s" loading="lazy">' % (src(h, fs[0], True), E(h['nome']))) if fs else \
           '<span class="sem-foto">%s</span>' % E(h['nome'])
     itens = ''.join('<li>%s</li>' % E(i) for i in h['itens'])
     extra = ''
@@ -112,7 +121,7 @@ def hotel(h):
     nome = E(h['nome'])
     fs = fotos(h)
     vid = youtube_id(h.get('video'))
-    capa = ' style="--foto:url(\'img/selecao/%s/%s\')"' % (h['slug'], fs[0]) if fs else ''
+    capa = ' style="--foto:url(\'%s\')"' % src(h, fs[0]) if fs else ''
     botoes = '<a class="btn btn-ouro" href="#orcamento">Quero uma cotação</a>'
     if fs:
         botoes += '\n    <a class="btn btn-linha" href="#fotos">Ver fotos</a>'
@@ -155,7 +164,7 @@ def hotel(h):
     fundo_branco = True
     if fs:
         itens = ''.join('''
-    <a class="gal-item" href="img/selecao/%s/%s"><img src="img/selecao/%s/mini/%s" alt="Foto do %s" loading="lazy"></a>''' % (h['slug'], f, h['slug'], f, E(h['curto'])) for f in fs)
+    <a class="gal-item" href="%s"><img src="%s" alt="Foto do %s" loading="lazy"></a>''' % (src(h, f), src(h, f, True), E(h['curto'])) for f in fs)
         out.append('''
 <section id="fotos" class="galeria-sec" style="background:#fff"><div class="wrap">
   <div class="titulo"><small>Fotos</small><h2>Conheça o %s</h2><p>Toque nas fotos para ampliar.</p></div>
