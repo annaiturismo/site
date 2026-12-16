@@ -108,6 +108,13 @@ HOTEIS = [
         'destino': ('maceio.html', 'Guia de Maceió e litoral de Alagoas'),
         'voo': 'Voo de Porto Alegre para Maceió e cerca de 30 minutos de carro até o hotel.',
         'video': '',
+        'fotos_url': [
+            'https://www.hotelresb2b.com/images/hoteles/36991_image67042632_0.jpg',
+            'https://www.hotelresb2b.com/images/hoteles/36991_image67042633_0.jpg',
+            'https://www.hotelresb2b.com/images/hoteles/36991_image67042639_0.jpg',
+            'https://www.hotelresb2b.com/images/hoteles/36991_image67042648_0.jpg',
+            'https://www.hotelresb2b.com/images/hoteles/36991_image67042641_0.jpg',
+        ],
     },
     {
         'slug': 'carmel-taiba', 'regiao': 'ceara',
@@ -272,6 +279,13 @@ HOTEIS = [
         'destino': ('', ''),
         'voo': 'Voo de Porto Alegre para Ilhéus e cerca de 1 hora de carro até o resort.',
         'video': '',
+        'fotos_url': [
+            'https://media.omnibees.com/Images/7214/Property/5913036.jpg',
+            'https://media.omnibees.com/Images/7214/Property/5913033.jpg',
+            'https://media.omnibees.com/Images/7214/Property/5913037.jpg',
+            'https://media.omnibees.com/Images/7214/Property/5913039.jpg',
+            'https://media.omnibees.com/Images/7214/Property/5913034.jpg',
+        ],
     },
     # ---- Hotéis incluídos em dez/2026 (orçamentos Infotravel 843158, 843163 e 6521837) ----
     {
