@@ -240,6 +240,13 @@ HOTEIS = [
         'destino': ('natal.html', 'Guia de Natal e Pipa'),
         'voo': 'Voo de Porto Alegre para Natal e cerca de 1h30 de carro até Pipa.',
         'video': '',
+        'fotos_url': [
+            'https://media.omnibees.com/Images/6059/Property/203178.jpg',
+            'https://media.omnibees.com/Images/6059/Property/203183.jpg',
+            'https://media.omnibees.com/Images/6059/Property/5855931.png',
+            'https://media.omnibees.com/Images/6059/Property/203185.jpg',
+            'https://media.omnibees.com/Images/6059/Property/5855932.png',
+        ],
     },
     {
         'slug': 'txai', 'regiao': 'bahia',
