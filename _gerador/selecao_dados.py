@@ -44,6 +44,13 @@ HOTEIS = [
         'destino': ('maceio.html', 'Guia de Maceió e litoral de Alagoas'),
         'voo': 'Voo de Porto Alegre para Maceió e cerca de 40 minutos de carro até o hotel.',
         'video': '',
+        'fotos_url': [
+            'https://media.omnibees.com/Images/8763/Property/1106171.jpg',
+            'https://media.omnibees.com/Images/8763/Property/1296778.jpg',
+            'https://media.omnibees.com/Images/8763/Property/1296776.jpg',
+            'https://media.omnibees.com/Images/8763/Property/1296773.jpg',
+            'https://media.omnibees.com/Images/8763/Property/389892.jpg',
+        ],
     },
     {
         'slug': 'gungaporanga', 'regiao': 'alagoas',
